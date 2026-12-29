@@ -11,6 +11,7 @@ import { data } from "./src/Data";
 
 export default defineConfig({
   site: data.siteConfig.metaUrl,
+  server: { host: "127.0.0.1", allowedHosts: ["localtest.me"] },
   trailingSlash: "never",
   build: { format: "file", inlineStylesheets: "always" },
   integrations: [
